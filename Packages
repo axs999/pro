@@ -1,0 +1,114 @@
+Package: cn.octoforce.copyvault
+Name: CopyVault(激活码版)
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.9.0
+Installed-Size: 6220
+icon: https://huayuarc.github.io/icon/CopyVault@2x.png
+Filename: debs/cn.octoforce.copyvault-1.9.0-rootless.deb
+Size: 1668684
+MD5sum: 5cf2692950c4a200c0afdd255f981c8b
+SHA1: 
+SHA256: 7a36ee951ff3222dd61e9bc603edbc58b796fdc19e0cd96390e36e7cd71a5471
+
+Package: cn.octoforce.copyvault
+Name: CopyVault(激活码版)
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.9.0
+Installed-Size: 6380
+icon: https://huayuarc.github.io/icon/CopyVault@2x.png
+Filename: debs/cn.octoforce.copyvault-1.9.0-roothide.deb
+Size: 1706972
+MD5sum: 1a521f308c287f34e1afb8eb271f98ac
+SHA1: 
+SHA256: 2c657a466a43716939232d79cbadfd87f0cb01f30c737ef91662ff9bf17c5fc4
+
+Package: cn.octoforce.squidextender
+Name: SquidExtender(激活码版)
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Conflicts: com.squidforce.squidextender
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
+Architecture: iphoneos-arm64
+Version: 3.7.4
+Installed-Size: 9988
+icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
+Filename: debs/cn.octoforce.squidextender-3.7.4-rootless.deb
+Size: 2285736
+MD5sum: b39c2907df5421bbf05c593921538247
+SHA1: 
+SHA256: 6badcdbe7dfe726fe6a1af0cbd475b409dc36216a79ca006c00fdc91efd0f03c
+
+Package: cn.octoforce.squidextender
+Name: SquidExtender(激活码版)
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
+Conflicts: com.squidforce.squidextender
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
+Architecture: iphoneos-arm64e
+Version: 3.7.4
+Installed-Size: 9988
+Pre-Depends: rootless-compat(>= 0.9)
+icon: https://huayuarc.github.io/icon/SquidExtender@2x.png
+Filename: debs/cn.octoforce.squidextender-3.7.4-roothide.deb
+Size: 2236912
+MD5sum: c920bd8c454f8a9f8e8ee3f2e4e51a6e
+SHA1: 
+SHA256: 52a03aa40b3aed65f50f32b73286f587444e5d057d8999cdc294eae46fe0bb98
+
+Package: cn.octoforce.squidgesturepro
+Name: SquidGesturePro(激活码)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
+Description: Gestures，激活码用户或需要激活码的用户安装此包，非激活码用户不要装!
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
+Architecture: iphoneos-arm64
+Version: 2.7.6-1
+Installed-Size: 6620
+icon: https://huayuarc.github.io/icon/squidgesturepro.jpg
+Filename: debs/cn.octoforce.squidgesturepro-2.7.6-1-rootless.deb
+Size: 1769976
+MD5sum: 5260729de2b051536e9157e970b9b8bd
+SHA1: 
+SHA256: e77ff170d55d583525b21e7fc9c9040b3e2a8ed51170abe6018b6d0dc1b93508
+
+Package: cn.octoforce.squidgesturepro
+Name: SquidGesturePro(激活码)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
+Description: Gestures，激活码用户或需要激活码的用户安装此包，非激活码用户不要装!
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
+Architecture: iphoneos-arm64e
+Version: 2.7.6-1
+Installed-Size: 6668
+icon: https://huayuarc.github.io/icon/squidgesturepro.jpg
+Filename: debs/cn.octoforce.squidgesturepro-2.7.6-1-roothide.deb
+Size: 1789620
+MD5sum: 3fc4ca46da84b6872dc4bc5d12408788
+SHA1: 
+SHA256: a1ec2cc72389697b7d0c73211f7850a5fee0938316d290f80daa1f6f32ef894d
